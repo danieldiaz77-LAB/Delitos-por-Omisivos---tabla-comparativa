@@ -1,0 +1,1 @@
+# Delitos-por-Omisivos---tabla-comparativa
